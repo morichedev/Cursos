@@ -1,0 +1,94 @@
+/* ==========================================================================
+   THEMES — Dark & Light premium palettes
+   ========================================================================== */
+
+:root[data-theme="dark"] {
+  --bg-base: #07070b;
+  --bg-elev-1: #0d0d14;
+  --bg-elev-2: #14141d;
+  --bg-elev-3: #1c1c28;
+  --bg-glass: rgba(20, 20, 29, 0.6);
+  --bg-glass-strong: rgba(28, 28, 40, 0.85);
+
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.14);
+
+  --text: #f4f4f7;
+  --text-soft: #b4b4c3;
+  --text-mute: #71717f;
+
+  --primary: #7c3aed;
+  --primary-soft: #8b5cf6;
+  --primary-glow: rgba(124, 58, 237, 0.4);
+  --accent: #06b6d4;
+  --accent-glow: rgba(6, 182, 212, 0.4);
+  --success: #10b981;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+  --gradient-primary: linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%);
+  --gradient-warm: linear-gradient(135deg, #f97316 0%, #ec4899 100%);
+  --gradient-cool: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
+  --gradient-success: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  --gradient-mesh:
+    radial-gradient(at 20% 10%, rgba(124, 58, 237, 0.22) 0px, transparent 50%),
+    radial-gradient(at 80% 0%, rgba(6, 182, 212, 0.18) 0px, transparent 50%),
+    radial-gradient(at 0% 80%, rgba(236, 72, 153, 0.15) 0px, transparent 50%);
+
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.4);
+  --shadow-md: 0 8px 24px rgba(0,0,0,0.35), 0 2px 6px rgba(0,0,0,0.3);
+  --shadow-lg: 0 24px 60px rgba(0,0,0,0.55), 0 8px 16px rgba(0,0,0,0.4);
+  --shadow-glow: 0 0 40px rgba(124, 58, 237, 0.25);
+}
+
+:root[data-theme="light"] {
+  --bg-base: #f6f7fb;
+  --bg-elev-1: #ffffff;
+  --bg-elev-2: #f0f1f7;
+  --bg-elev-3: #e5e7f0;
+  --bg-glass: rgba(255, 255, 255, 0.7);
+  --bg-glass-strong: rgba(255, 255, 255, 0.92);
+
+  --border: rgba(15, 18, 30, 0.08);
+  --border-strong: rgba(15, 18, 30, 0.14);
+
+  --text: #0c0e1a;
+  --text-soft: #4a4f63;
+  --text-mute: #8b8fa3;
+
+  --primary: #6d28d9;
+  --primary-soft: #7c3aed;
+  --primary-glow: rgba(109, 40, 217, 0.25);
+  --accent: #0891b2;
+  --accent-glow: rgba(8, 145, 178, 0.25);
+  --success: #059669;
+  --warning: #d97706;
+  --danger: #dc2626;
+
+  --gradient-primary: linear-gradient(135deg, #6d28d9 0%, #0891b2 100%);
+  --gradient-warm: linear-gradient(135deg, #ea580c 0%, #db2777 100%);
+  --gradient-cool: linear-gradient(135deg, #0891b2 0%, #2563eb 100%);
+  --gradient-success: linear-gradient(135deg, #059669 0%, #047857 100%);
+  --gradient-mesh:
+    radial-gradient(at 20% 10%, rgba(124, 58, 237, 0.12) 0px, transparent 50%),
+    radial-gradient(at 80% 0%, rgba(6, 182, 212, 0.10) 0px, transparent 50%),
+    radial-gradient(at 0% 80%, rgba(236, 72, 153, 0.08) 0px, transparent 50%);
+
+  --shadow-sm: 0 1px 2px rgba(15,18,30,0.06);
+  --shadow-md: 0 8px 24px rgba(15,18,30,0.08), 0 2px 6px rgba(15,18,30,0.04);
+  --shadow-lg: 0 24px 60px rgba(15,18,30,0.12), 0 8px 16px rgba(15,18,30,0.06);
+  --shadow-glow: 0 0 40px rgba(109, 40, 217, 0.15);
+}
+
+[data-theme="dark"] .icon-light { display: none; }
+[data-theme="light"] .icon-dark { display: none; }
+
+/* Language brand colors used in cards / icons */
+:root {
+  --c-html: #e34c26;
+  --c-css: #1572b6;
+  --c-js: #f7df1e;
+  --c-py: #3776ab;
+  --c-php: #777bb4;
+  --c-sql: #00758f;
+}
